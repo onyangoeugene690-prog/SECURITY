@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egerton University Security Department</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <div class="heading1">
+        <div class="header-container">
+            <img src="egerton-official-logo.png" alt="Egerton University Official Crest" class="university-logo">
+            <div class="header-text">
+                <h1>Egerton University</h1>
+                <h3>Transforming Lives Through Quality Education</h3>
+                <h3 class="dept-title">Security Department</h3>
+            </div>
+        </div>
+    </div>
+
+    <nav class="top-nav" aria-label="Security department sections">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="menu-label">Menu</span>
+        </button>
+        <div class="nav-links" id="primary-navigation">
+            <a href="#officer" class="nav-link active" data-page="officer">Department Overview</a>
+            <a href="#services" class="nav-link" data-page="services">Services</a>
+            <a href="#report" class="nav-link" data-page="report">Report an Incident</a>
+            <a href="#safety" class="nav-link" data-page="safety">Safety Tips</a>
+            <a href="#news" class="nav-link" data-page="news">News &amp; Announcements</a>
+            <a href="#about" class="nav-link" data-page="about">About Us</a>
+            <a href="#contact" class="nav-link" data-page="contact">Contact Us</a>
+            <a href="#help" class="nav-link" data-page="help">Help &amp; Support</a>
+        </div>
+    </nav>
+
+<main>
+    <section id="officer" class="page">
+        <h2 class="heading">Security Department</h2>
+        <div class="security-hero">
+            <p>Protecting students, staff, visitors, and university property through professional campus security services.</p>
+            <strong class="emergency-alert">For emergencies, contact the University Security Control Room immediately.</strong>
+        </div>
+
+        <!-- Animated Security Department Banner Slider -->
+        <div class="security-slider" aria-label="Security Department Highlights">
+            <div class="slides-container">
+                <!-- Slide 1 -->
+                <div class="slide active">
+                    <div class="slide-visual slide-bg-1">
+                        <img src="egerton-official-logo.png" alt="Egerton Security Crest" class="slide-logo-watermark">
+                        <div class="slide-icon-wrap">
+                            <svg class="slide-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="M9 12l2 2 4-4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="slide-overlay">
+                        <div class="slide-content">
+                            <span class="slide-badge">24/7 Campus Protection</span>
+                            <h3 class="slide-title">Egerton University Security Patrol</h3>
+                            <p class="slide-desc">Continuous patrols across Njoro Main Campus and Nakuru City Campus to maintain safety, prevent crime, and safeguard students and staff.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <div class="slide-visual slide-bg-2">
+                        <img src="egerton-official-logo.png" alt="Egerton Security Crest" class="slide-logo-watermark">
+                        <div class="slide-icon-wrap">
+                            <svg class="slide-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="slide-overlay">
+                        <div class="slide-content">
+                            <span class="slide-badge alert">Immediate Response</span>
+                            <h3 class="slide-title">Emergency Rapid Response Team</h3>
+                            <p class="slide-desc">Quick deployment of trained security personnel and instant coordination with campus emergency services during critical situations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide">
+                    <div class="slide-visual slide-bg-3">
+                        <img src="egerton-official-logo.png" alt="Egerton Security Crest" class="slide-logo-watermark">
+                        <div class="slide-icon-wrap">
+                            <svg class="slide-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="slide-overlay">
+                        <div class="slide-content">
+                            <span class="slide-badge">Access Control &amp; Gate Screening</span>
+                            <h3 class="slide-title">Campus Perimeter &amp; Gate Security</h3>
+                            <p class="slide-desc">Verifying credentials, monitoring vehicle entry, and enforcing screening procedures at all university entrance gates.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="slide">
+                    <div class="slide-visual slide-bg-4">
+                        <img src="egerton-official-logo.png" alt="Egerton Security Crest" class="slide-logo-watermark">
+                        <div class="slide-icon-wrap">
+                            <svg class="slide-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="slide-overlay">
+                        <div class="slide-content">
+                            <span class="slide-badge">Community Support</span>
+                            <h3 class="slide-title">24/7 Night Safety Escort Service</h3>
+                            <p class="slide-desc">Providing safety escorts for students and staff walking across campus routes, libraries, and student hostels at night.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button class="slider-btn prev-btn" aria-label="Previous Slide" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="slider-btn next-btn" aria-label="Next Slide" onclick="changeSlide(1)">&#10095;</button>
+
+            <!-- Slide Indicators -->
+            <div class="slider-dots">
+                <span class="dot active" onclick="setSlide(0)"></span>
+                <span class="dot" onclick="setSlide(1)"></span>
+                <span class="dot" onclick="setSlide(2)"></span>
+                <span class="dot" onclick="setSlide(3)"></span>
+            </div>
+        </div>
+        <div class="security-stats" aria-label="Security department information">
+            <div class="stat-card">
+                <span class="live-badge"><span class="status-dot"></span> LIVE 24/7</span>
+                <strong>24/7</strong>
+                <span>Campus Support</span>
+            </div>
+            <div class="stat-card">
+                <strong>5</strong>
+                <span>Security Services</span>
+            </div>
+            <div class="stat-card">
+                <strong>1</strong>
+                <span>University Community</span>
+            </div>
+        </div>
+        <div class="department-grid">
+            <article class="home-card">
+                <div class="card-icon-header">
+                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <h3>Campus Patrol</h3>
+                </div>
+                <p>Visible and routine patrols throughout residential, academic, and administrative areas. Patrols help identify hazards, deter unauthorized activity, and provide a point of contact for people who need assistance.</p>
+            </article>
+            <article class="home-card">
+                <div class="card-icon-header">
+                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                    <h3>Rapid Response</h3>
+                </div>
+                <p>Security personnel assess reported incidents, attend the location when appropriate, and coordinate with university or emergency services as needed. Share your location and any immediate risks when requesting help.</p>
+            </article>
+            <article class="home-card">
+                <div class="card-icon-header">
+                    <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <h3>Campus Support</h3>
+                </div>
+                <p>Students, staff, and visitors can seek assistance with campus safety concerns, access issues, and guidance on reporting an incident. For urgent situations, use the university's official emergency contact channels.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="services" class="page">
+        <h2 class="heading">Security Services</h2>
+        <div class="department-grid">
+            <article>
+                <h3>Gate and Access Control</h3>
+                <p>Monitoring entry points and vehicle or pedestrian access to university premises. Keep your university identification available and follow instructions from authorized security personnel.</p>
+            </article>
+            <article>
+                <h3>Incident Response</h3>
+                <p>Assessment and response to safety, security, and suspicious activity reports. Useful details include the location, time, a description of what happened, and whether anyone needs immediate help.</p>
+            </article>
+            <article>
+                <h3>Safety Escort</h3>
+                <p>Assistance for community members who require escort support within campus areas. Request an escort through the university's official security contact channels and state your current location and destination.</p>
+            </article>
+            <article>
+                <h3>Lost Property</h3>
+                <p>Report lost or found property with a clear description, the approximate time and place, and your contact details. Do not share sensitive personal information publicly.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="report" class="page">
+        <h2 class="heading">Report an Incident</h2>
+        <p>Use this form to record a non-emergency incident. For immediate danger or a serious crime, contact campus security directly.</p>
+        <p>Include when and where the incident happened, what you observed, and whether anyone is at risk. Avoid confronting a person involved or disturbing evidence.</p>
+        <div>
+            <label for="textA" class="sr-only" style="display:none;">Incident Description</label>
+            <textarea name="noteContent" id="textA"
+            placeholder="Describe what happened, where it occurred, and when it happened..."></textarea>
+        </div>
+        <div class="report-actions">
+            <button id="submit" type="button" class="submit" onclick="showContent()">Submit Report</button>
+            <button id="clear" type="button" class="submit clear-btn" onclick="clearReport()">Clear Report</button>
+        </div>
+
+        <h3>Report Status</h3>
+        <p id="show"></p>
+    </section>
+
+    <section id="safety" class="page">
+        <h2 class="heading">Safety Tips</h2>
+        <ul class="security-list">
+            <li>Keep your identification and valuables secure while on campus.</li>
+            <li>Use well-lit routes and avoid isolated areas, especially at night.</li>
+            <li>Report unattended packages, suspicious behavior, or damaged security equipment.</li>
+            <li>Do not obstruct gates, emergency exits, or access-control points.</li>
+            <li>Know the location of emergency assembly points and follow official instructions.</li>
+            <li>Keep doors and windows secured when leaving a room or residence.</li>
+            <li>When reporting an emergency, give a precise location and follow responders' directions.</li>
+            <li>Do not post another person's private details or unverified incident information online.</li>
+        </ul>
+    </section>
+
+    <section id="news" class="page">
+        <h2 class="heading">News and Announcements</h2>
+        <p style="margin-top: 10px; font-size: 18px;">Stay informed with the latest safety alerts, campus security updates, and official announcements from the Egerton University Security Department.</p>
+
+        <!-- Search & Filter Controls -->
+        <div class="news-controls">
+            <div class="news-filters">
+                <button class="news-filter-btn active" onclick="filterNews('all')">All News</button>
+                <button class="news-filter-btn" onclick="filterNews('alert')">Alerts</button>
+                <button class="news-filter-btn" onclick="filterNews('update')">Security Updates</button>
+                <button class="news-filter-btn" onclick="filterNews('notice')">Notices</button>
+            </div>
+            <div class="news-search">
+                <input type="text" id="newsSearchInput" aria-label="Search news and announcements" onkeyup="searchNews()" placeholder="Search news &amp; announcements...">
+            </div>
+        </div>
+
+        <!-- News Grid -->
+        <div class="department-grid news-grid">
+            <article class="news-item" data-category="alert">
+                <div class="news-meta">
+                    <span class="news-badge alert">Urgent Alert</span>
+                    <span class="news-date">October 24, 2026</span>
+                </div>
+                <h3>Enhanced Campus Access &amp; Gate Screening</h3>
+                <p>Security personnel at all university entry gates have increased screening procedures for motor vehicles and pedestrians. All students, staff, and visitors must display valid university identification or visitor passes upon entry.</p>
+            </article>
+
+            <article class="news-item" data-category="update">
+                <div class="news-meta">
+                    <span class="news-badge">Security Update</span>
+                    <span class="news-date">October 18, 2026</span>
+                </div>
+                <h3>Night-Time Safety Patrols Extended</h3>
+                <p>Night-time security patrols around residential hostels, library corridors, and main walking routes have been reinforced. Escort assistance is available 24/7 by calling the Security Control Room.</p>
+            </article>
+
+            <article class="news-item" data-category="notice">
+                <div class="news-meta">
+                    <span class="news-badge notice">Campus Notice</span>
+                    <span class="news-date">October 10, 2026</span>
+                </div>
+                <h3>Annual Campus Evacuation &amp; Fire Safety Drill</h3>
+                <p>The annual fire safety drill is scheduled for all academic buildings next week. Please familiarize yourself with emergency assembly points and obey safety marshals during the exercise.</p>
+            </article>
+
+            <article class="news-item" data-category="update">
+                <div class="news-meta">
+                    <span class="news-badge">Security Update</span>
+                    <span class="news-date">September 28, 2026</span>
+                </div>
+                <h3>CCTV Camera Coverage Expansion in Hostels</h3>
+                <p>Installation of high-definition CCTV security cameras across student hostels and perimeter fences has been completed to deter theft and boost student safety.</p>
+            </article>
+
+            <article class="news-item" data-category="notice">
+                <div class="news-meta">
+                    <span class="news-badge notice">Campus Notice</span>
+                    <span class="news-date">September 15, 2026</span>
+                </div>
+                <h3>Unclaimed Property Clearance at Main Gate Security</h3>
+                <p>Items collected during campus patrols (IDs, keys, electronics, bags) are held at the Security Main Office. Owners can claim their property by presenting proof of identification.</p>
+            </article>
+
+            <article class="news-item" data-category="update">
+                <div class="news-meta">
+                    <span class="news-badge">Security Update</span>
+                    <span class="news-date">September 02, 2026</span>
+                </div>
+                <h3>Community Safety &amp; Fraud Awareness Workshop</h3>
+                <p>Students and employees are encouraged to participate in security orientation sessions covering online safety, cybercrime prevention, and emergency response procedures.</p>
+            </article>
+        </div>
+
+        <!-- Alert Subscription Box -->
+        <div class="news-subscribe">
+            <h3>Subscribe to Campus Security Alerts</h3>
+            <p>Receive immediate security updates and emergency announcements directly to your email.</p>
+            <form id="newsSubscribeForm" onsubmit="subscribeNews(event)">
+                <div class="subscribe-form-group">
+                    <input type="email" id="subscribeEmail" aria-label="University email address" placeholder="Enter your university email address" required>
+                    <button type="submit" class="submit">Subscribe</button>
+                </div>
+                <p id="subscribeStatus" class="support-status" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+
+        <!-- News & Announcements Live Marquee Ticker -->
+        <div class="news-marquee-container" aria-label="Latest News &amp; Announcements Ticker">
+            <div class="marquee-header">
+                <span class="marquee-live-dot"></span>
+                <strong>LATEST NEWS TICKER:</strong>
+            </div>
+            <div class="marquee-scroll-wrapper">
+                <marquee class="news-marquee" behavior="scroll" direction="left" scrollamount="5" onmouseover="this.stop();" onmouseout="this.start();">
+                    <span class="marquee-item">
+                        <span class="marquee-badge alert">Urgent Alert</span>
+                        <strong>[Oct 24, 2026] Enhanced Campus Access &amp; Gate Screening:</strong> Security personnel at entry gates have increased screening procedures. Valid university ID or visitor pass required.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge update">Security Update</span>
+                        <strong>[Oct 18, 2026] Night-Time Safety Patrols Extended:</strong> Patrols around hostels and library corridors reinforced. 24/7 escort assistance available via Control Room.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge notice">Campus Notice</span>
+                        <strong>[Oct 10, 2026] Annual Evacuation &amp; Fire Safety Drill:</strong> Drill scheduled for all academic buildings next week. Please familiarize yourself with assembly points.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge update">Security Update</span>
+                        <strong>[Sep 28, 2026] CCTV Camera Expansion in Hostels:</strong> High-definition CCTV installation completed across student hostels and perimeter fences.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge notice">Campus Notice</span>
+                        <strong>[Sep 15, 2026] Unclaimed Property Clearance:</strong> Items collected during campus patrols held at Main Gate Security. Present ID to claim.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge update">Security Update</span>
+                        <strong>[Sep 02, 2026] Community Safety &amp; Fraud Workshop:</strong> Security orientation sessions covering online safety, fraud prevention, and emergency response.
+                    </span>
+                </marquee>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="page">
+        <div class="support-main">
+            <section class="support-intro" aria-labelledby="about-heading">
+                <h2 id="about-heading" class="heading">About the Security Department</h2>
+                <p>The Egerton University Security Department protects students, staff, visitors, academic facilities, residential areas, vehicles, and university property. It supports a safe, orderly, and welcoming environment across the university.</p>
+            </section>
+
+            <section class="support-emergency" aria-labelledby="responsibility-heading">
+                <h3 id="responsibility-heading">Our Responsibility</h3>
+                <p>The department prevents and responds to security incidents, supports emergency operations, controls access to university premises, and assists the university community. Campus safety is a shared responsibility, and all members are encouraged to report hazards or suspicious activity promptly.</p>
+            </section>
+
+            <section class="support-grid" aria-label="Security department services">
+                <article class="support-card">
+                    <h3>Campus Patrol</h3>
+                    <p>Security personnel carry out regular patrols of academic buildings, hostels, offices, entrances, and open areas to deter threats and identify safety hazards.</p>
+                </article>
+                <article class="support-card">
+                    <h3>Incident Response</h3>
+                    <p>The department assesses reports of crime, disorder, emergencies, and suspicious activity. Officers respond according to the situation and coordinate with university or external emergency services when necessary.</p>
+                </article>
+                <article class="support-card">
+                    <h3>Access Control</h3>
+                    <p>Security staff manage and monitor entry points, vehicles, visitors, and authorized access to help prevent unauthorized activity on campus.</p>
+                </article>
+                <article class="support-card">
+                    <h3>Emergency Assistance</h3>
+                    <p>The department provides initial response and support during urgent incidents. It helps members of the community follow safety instructions and move to secure areas.</p>
+                </article>
+                <article class="support-card">
+                    <h3>Safety Escorts</h3>
+                    <p>Where available, authorized security personnel assist community members who need support moving within campus areas.</p>
+                </article>
+                <article class="support-card">
+                    <h3>Lost Property and Safety Advice</h3>
+                    <p>The department receives security-related reports, assists with lost or found property concerns, and provides guidance on personal and campus safety.</p>
+                </article>
+            </section>
+
+            <section class="support-faq" aria-labelledby="values-heading">
+                <h2 id="values-heading" class="heading">Our Commitment</h2>
+                <details open>
+                    <summary>Professional and respectful service</summary>
+                    <p>The department aims to serve every student, staff member, and visitor fairly, respectfully, and without discrimination.</p>
+                </details>
+                <details>
+                    <summary>Safety and prevention</summary>
+                    <p>Regular patrols, awareness, access control, and prompt reporting help prevent incidents and reduce risks across university facilities.</p>
+                </details>
+                <details>
+                    <summary>Accountability and confidentiality</summary>
+                    <p>Reports are handled responsibly. Information should be shared only through authorized university channels and limited to people who need it to respond or investigate.</p>
+                </details>
+                <details>
+                    <summary>Community partnership</summary>
+                    <p>Students and staff contribute to campus security by securing belongings, following safety instructions, observing surroundings, and reporting concerns early.</p>
+                </details>
+            </section>
+
+            <section class="support-request" aria-labelledby="emergency-section-heading">
+                <h2 id="emergency-section-heading" class="heading">Reporting an Incident</h2>
+                <p>For an ongoing or life-threatening emergency, contact the Egerton University Security Department immediately. For a non-emergency incident, use the university incident report form and provide the location, date, time, and a factual description.</p>
+                <a class="support-action" href="#report">Report a non-emergency incident</a>
+                <a class="support-action" href="#contact">View Security contacts</a>
+            </section>
+        </div>
+    </section>
+
+    <section id="contact" class="page">
+        <div class="support-main">
+            <section class="support-intro" aria-labelledby="contact-heading">
+                <h2 id="contact-heading" class="heading">Contact Security</h2>
+                <p>Use the official Security Hotline for urgent security assistance and the university general inquiry line for other administrative matters.</p>
+            </section>
+
+            <section class="support-emergency" aria-labelledby="hotline-heading">
+                <h3 id="hotline-heading">Egerton University Security Hotline</h3>
+                <p>Available for Main Campus and Nakuru City Campus College security enquiries.</p>
+                <a class="support-action" href="tel:+254725964695">Call +254 725 964 695</a>
+            </section>
+
+            <section class="support-grid" aria-label="Campus contact details">
+                <article class="support-card">
+                    <h3>Main Campus - Njoro</h3>
+                    <p><strong>Security Hotline:</strong><br>
+                        <a href="tel:+254725964695">+254 725 964 695</a>
+                    </p>
+                    <p><strong>General Inquiry:</strong><br>
+                        <a href="tel:+254512110000">+254 512110000</a>
+                    </p>
+                    <p><strong>Address:</strong><br>
+                        Along Nakuru-Mau Narok Road<br>
+                        P.O. Box 536-20115, Egerton
+                    </p>
+                </article>
+
+                <article class="support-card">
+                    <h3>Nakuru City Campus College</h3>
+                    <p><strong>Security Hotline:</strong><br>
+                        <a href="tel:+254725964695">+254 725 964 695</a>
+                    </p>
+                    <p><strong>General Inquiries:</strong><br>
+                        <a href="tel:+2540512217942">+254 051 2217942</a><br>
+                        <a href="tel:+2540512215299">+254 051 2215299</a>
+                    </p>
+                    <p><strong>Address:</strong><br>
+                        Along Nakuru-Eldoret Highway<br>
+                        George Morara Avenue<br>
+                        P.O. Box 13357-20100, Nakuru
+                    </p>
+                </article>
+
+                <article class="support-card">
+                    <h3>When to Call Security</h3>
+                    <p>Call for immediate assistance with an ongoing security concern, suspicious activity, campus access issue, or a safety escort request.</p>
+                    <p>For a life-threatening emergency, also contact Kenya's national emergency services or the nearest police or medical facility.</p>
+                </article>
+            </section>
+
+            <section class="support-request" aria-labelledby="contact-report-heading">
+                <h2 id="contact-report-heading" class="heading">Before Making a Report</h2>
+                <div class="department-grid">
+                    <article>
+                        <h3>Provide Useful Details</h3>
+                        <p>Give your location, the time of the incident, and a clear description of what happened. Do not confront anyone or put yourself at risk.</p>
+                    </article>
+                    <article>
+                        <h3>Keep Information Private</h3>
+                        <p>Do not share passwords, bank details, identification numbers, or other sensitive personal information in a public report or message.</p>
+                    </article>
+                </div>
+                <a class="support-action" href="#report">Open the incident report form</a>
+            </section>
+        </div>
+    </section>
+
+    <section id="help" class="page">
+        <div class="support-main">
+            <section class="support-intro" aria-labelledby="support-heading">
+                <h2 id="support-heading" class="heading">Security Help and Support</h2>
+                <p>Find guidance for reporting concerns, requesting campus assistance, and using university security services.</p>
+            </section>
+
+            <section class="support-emergency" aria-labelledby="emergency-heading">
+                <h3 id="emergency-heading">Immediate emergency?</h3>
+                <p>Do not wait to submit this form. Contact the Egerton University Security Control Room or the relevant emergency service through the university's official contact channels.</p>
+                <a class="support-action" href="#contact">View official contact channels</a>
+            </section>
+
+            <section class="support-grid" aria-label="Help topics">
+                <article class="support-card">
+                    <h3>Report an Incident</h3>
+                    <p>Use the incident report form on the Security Department page for non-emergency matters.</p>
+                    <a href="#report">Go to incident reporting</a>
+                </article>
+                <article class="support-card">
+                    <h3>Campus Safety Advice</h3>
+                    <p>Review practical safety tips for movement, secure rooms, access points, and emergency preparedness.</p>
+                    <a href="#safety">View safety tips</a>
+                </article>
+                <article class="support-card">
+                    <h3>Lost or Found Property</h3>
+                    <p>Provide a clear description and the approximate location and time. Keep documents and passwords private.</p>
+                    <a href="#contact">Contact Security</a>
+                </article>
+            </section>
+
+            <section class="support-faq" aria-labelledby="faq-heading">
+                <h2 id="faq-heading" class="heading">Frequently Asked Questions</h2>
+
+                <details>
+                    <summary>What should I include in an incident report?</summary>
+                    <p>Include the date and time, exact or approximate location, what occurred, a description of any people or vehicles involved, and whether anyone is in immediate danger. Do not include private passwords or sensitive identification numbers.</p>
+                </details>
+                <details>
+                    <summary>What is an emergency?</summary>
+                    <p>An emergency includes an immediate threat to life or safety, an ongoing crime, a serious injury, fire, or a dangerous security situation. Use the official emergency phone channels rather than the non-emergency form.</p>
+                </details>
+                <details>
+                    <summary>Can I report something anonymously?</summary>
+                    <p>When safety permits, provide enough identifying information for security staff to follow up. Where a university procedure allows anonymous reporting, follow the instructions provided by the official Security Department channel.</p>
+                </details>
+                <details>
+                    <summary>How do I request a safety escort?</summary>
+                    <p>Contact Security using the official university channel and provide your current location, intended destination, and the time assistance is needed.</p>
+                </details>
+                <details>
+                    <summary>What should I do if I encounter suspicious activity?</summary>
+                    <p>Move to a safe location and report the activity without confronting anyone. Note a location and useful observations, but do not place yourself at risk.</p>
+                </details>
+            </section>
+
+            <section class="support-request" aria-labelledby="request-heading">
+                <h2 id="request-heading" class="heading">Ask Security for Help</h2>
+                <p>Use this form for general, non-emergency support. It prepares a request for staff to review.</p>
+                <form id="support-form">
+                    <div class="support-form-grid">
+                        <div>
+                            <label for="support-name">Your name</label>
+                            <input id="support-name" name="name" type="text" autocomplete="name" required>
+                        </div>
+                        <div>
+                            <label for="support-email">University email</label>
+                            <input id="support-email" name="email" type="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <label for="support-topic">How can we help?</label>
+                    <select id="support-topic" name="topic" required>
+                        <option value="">Choose a topic</option>
+                        <option>General security information</option>
+                        <option>Lost or found property</option>
+                        <option>Safety escort</option>
+                        <option>Access or gate concern</option>
+                        <option>Safety concern</option>
+                        <option>Website or reporting assistance</option>
+                    </select>
+                    <label for="support-message">Message</label>
+                    <textarea id="support-message" name="message" placeholder="Describe your request and include the relevant location..." required></textarea>
+                    <button class="submit" type="submit">Submit Support Request</button>
+                    <p id="support-status" class="support-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 Egerton University Security Department</p>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="#officer">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#help">Help &amp; Support</a>
+        </nav>
+    </div>
+</footer>
+</body>
+<script src="project.js"></script>
+</html>
