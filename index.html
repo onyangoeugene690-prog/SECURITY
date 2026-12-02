@@ -220,8 +220,10 @@
             <textarea name="noteContent" id="textA"
             placeholder="Describe what happened, where it occurred, and when it happened..."></textarea>
         </div>
-        <button id="submit" type="button" class="submit" onclick="showContent()">Submit Report</button>
-        <button id="clear" type="button" class="submit" onclick="clearReport()">Clear Report</button>
+        <div class="report-actions">
+            <button id="submit" type="button" class="submit" onclick="showContent()">Submit Report</button>
+            <button id="clear" type="button" class="submit clear-btn" onclick="clearReport()">Clear Report</button>
+        </div>
 
         <h3>Report Status</h3>
         <p id="show"></p>
@@ -326,6 +328,47 @@
                 </div>
                 <p id="subscribeStatus" class="support-status" role="status" aria-live="polite"></p>
             </form>
+        </div>
+
+        <!-- News & Announcements Live Marquee Ticker -->
+        <div class="news-marquee-container" aria-label="Latest News &amp; Announcements Ticker">
+            <div class="marquee-header">
+                <span class="marquee-live-dot"></span>
+                <strong>LATEST NEWS TICKER:</strong>
+            </div>
+            <div class="marquee-scroll-wrapper">
+                <marquee class="news-marquee" behavior="scroll" direction="left" scrollamount="5" onmouseover="this.stop();" onmouseout="this.start();">
+                    <span class="marquee-item">
+                        <span class="marquee-badge alert">Urgent Alert</span>
+                        <strong>[Oct 24, 2026] Enhanced Campus Access &amp; Gate Screening:</strong> Security personnel at entry gates have increased screening procedures. Valid university ID or visitor pass required.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge update">Security Update</span>
+                        <strong>[Oct 18, 2026] Night-Time Safety Patrols Extended:</strong> Patrols around hostels and library corridors reinforced. 24/7 escort assistance available via Control Room.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge notice">Campus Notice</span>
+                        <strong>[Oct 10, 2026] Annual Evacuation &amp; Fire Safety Drill:</strong> Drill scheduled for all academic buildings next week. Please familiarize yourself with assembly points.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge update">Security Update</span>
+                        <strong>[Sep 28, 2026] CCTV Camera Expansion in Hostels:</strong> High-definition CCTV installation completed across student hostels and perimeter fences.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge notice">Campus Notice</span>
+                        <strong>[Sep 15, 2026] Unclaimed Property Clearance:</strong> Items collected during campus patrols held at Main Gate Security. Present ID to claim.
+                    </span>
+                    <span class="marquee-divider">&#9670;</span>
+                    <span class="marquee-item">
+                        <span class="marquee-badge update">Security Update</span>
+                        <strong>[Sep 02, 2026] Community Safety &amp; Fraud Workshop:</strong> Security orientation sessions covering online safety, fraud prevention, and emergency response.
+                    </span>
+                </marquee>
+            </div>
         </div>
     </section>
 
